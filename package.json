@@ -1,0 +1,37 @@
+{
+  "name": "@daz4126/xenon",
+  "version": "0.1.0",
+  "main": "xenon.js",
+  "type": "module",
+  "scripts": {
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "test:run": "vitest run"
+  },
+  "keywords": [
+    "tiny",
+    "reactive",
+    "state",
+    "light",
+    "csp-safe",
+    "no-eval"
+  ],
+  "author": "DAZ",
+  "license": "MIT",
+  "description": "CSP-safe reactive library - a variant of Helium that works without unsafe-eval",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/daz-codes/xenon.git"
+  },
+  "bugs": {
+    "url": "https://github.com/daz-codes/xenon/issues"
+  },
+  "homepage": "https://github.com/daz-codes/xenon#readme",
+  "dependencies": {
+    "@daz4126/helium": "^0.30.0"
+  },
+  "devDependencies": {
+    "jsdom": "^27.0.1",
+    "vitest": "^3.2.4"
+  }
+}
